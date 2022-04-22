@@ -1,4 +1,4 @@
-Opening the calculator app on a <strong>Google Pixel 3A</strong> mobile phone:
+Opening the calculator app on a <strong>`Google Pixel 3A`</strong> mobile phone:
 
 ### If the calculator icon [image] does not appear on your home screen: 
 1. Touch the settings [image] icon on your home screen
