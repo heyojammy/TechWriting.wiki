@@ -14,6 +14,6 @@ Opening the calculator app on a <strong>Google Pixel 3A</strong> mobile phone:
  
 ### Using Shortcuts: 
 1. Use your finger to swipe up on the screen
-2. Select "Calculator" from the list of apps [image]
+2. Select "Calculator" [image] from the list of apps 
 3. The app will open [image]
 
