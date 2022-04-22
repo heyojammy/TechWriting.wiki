@@ -1,2 +1,5 @@
 Welcome to my first Wiki page! 
-Here, I will implement concepts learned during my Udemy Technical Writing course. 
+<br>
+Here, I will implement concepts learned during my Udemy Technical Writing course. Let's write!
+<br>
+![death note writing gif](https://c.tenor.com/zENEuCy4ZNMAAAAC/light-death-note.gif)
