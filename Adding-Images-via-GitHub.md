@@ -1,7 +1,7 @@
 1. Upload image on your computer to your repository
 * Click the "Code" tab
 * Click "Add Files"
-* Click "Upload"
+* Click "Upload" and commit your changes
 2. Right click on image name
 3. Click "copy image address" 
 4. Return to your Wiki page 
